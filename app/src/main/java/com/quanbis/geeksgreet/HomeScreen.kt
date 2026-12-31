@@ -33,6 +33,11 @@ fun GreetingSection(name: String = "Geeks") {
             Text(
                 text = "Good Morning, $name",
                 style = MaterialTheme.typography.headlineLarge,
+                color = Color.White
+            )
+            Text(
+                text = "We wish you have a good day",
+                style = MaterialTheme.typography.bodyLarge,
                 color = Color.Gray
             )
 
